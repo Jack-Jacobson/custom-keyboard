@@ -1,12 +1,12 @@
 # Monday, July 13, 2026 -  Thursday, July 16, 2026 - 2 hours logged
 I have begun work on my custom keyboard! I originally wanted a 75% with a dial, but I decided it was too complicated. However, I didnt decide that until I sent two hours researching and creating the below schematic
-![schematic](image.png)
+![schematic](https://cdn.hackclub.com/019f71aa-c3ce-7a12-93f4-2c706458bf68/image.png)
 I did a lot of research on how to create these keyboards, as tbh the guide left me wondering a lot. 
 
 # Thursday, July 16, 2026 - 1 hours logged
 I realized I messed up again. It did take a lot less time to make, but I messed up the layot. Will try again tommorow prolly maybe. (Third trys the charm?)
-![schematic](image2.png)
-![PCB](image3.png)
+![schematic](https://cdn.hackclub.com/019f71aa-d5d8-7180-96ef-bf3609b428f0/image.png)
+![PCB](https://cdn.hackclub.com/019f71aa-e952-7d08-ac10-95e9e7eac5a9/image.png)
 
 # Friday, July 17, 2026 - 3.5 Hours Logged
 Timelapse: https://lapse.hackclub.com/timelapse/S7pM8B8EiBEY
