@@ -179,12 +179,6 @@
 		(path "/0a52b9e9-72b2-4d8a-af85-15686ef5eac4")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -481,12 +475,6 @@
 		(path "/d7734b4e-35bd-438a-a9fc-0ab3dd66b78b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -783,12 +771,6 @@
 		(path "/27063bf2-582e-49a1-89bc-8ec37a9d4cb8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1047,12 +1029,6 @@
 		(path "/d8c5a0d0-890d-4611-a26d-53b240c3f6aa")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1274,6 +1250,39 @@
 			(uuid "0e7f5b0c-5267-43de-a4f6-28fbe81ea164")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -1329,12 +1338,6 @@
 		(path "/1a59c169-a274-4ff3-a62c-9c5df90db29a")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1556,6 +1559,39 @@
 			(uuid "54b2043a-ecb1-4927-85d8-6af4c57ed4aa")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -1611,12 +1647,6 @@
 		(path "/d71e3e0f-d7e0-4f61-9f8a-feb9065fde1b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1838,6 +1868,39 @@
 			(uuid "3d37f44a-adf2-47c8-afd1-4397d1761ded")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -1893,12 +1956,6 @@
 		(path "/03aa141b-ba81-43cf-8ab5-becfa083891b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2120,6 +2177,39 @@
 			(uuid "05621a9e-2362-48bc-b024-8362972c597e")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -2175,12 +2265,6 @@
 		(path "/997c971c-a273-4f30-98fc-789a906d9dac")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2402,6 +2486,39 @@
 			(uuid "d228f8bf-2589-46a7-8ddb-4d3d6a5af820")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -2495,12 +2612,6 @@
 		(path "/1904c8ca-d735-4d6b-b105-db6661b5b787")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2797,12 +2908,6 @@
 		(path "/28217c56-7f24-420e-9170-e60f5aa9eeb8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3061,12 +3166,6 @@
 		(path "/ca94882a-2c8d-43b5-8241-40ce7d7abfc6")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3288,6 +3387,39 @@
 			(uuid "c87c11aa-b319-4c30-bf07-212389b44761")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -3343,12 +3475,6 @@
 		(path "/0ccd5f59-8ced-4e41-b03b-b3aa42794269")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3570,6 +3696,39 @@
 			(uuid "a8256edf-c53e-443f-8c50-bcd5ded6584c")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -3663,12 +3822,6 @@
 		(path "/4014fa09-7687-47fc-8071-56e0bd2c67ca")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3927,12 +4080,6 @@
 		(path "/4dbfffd3-7b7c-4de0-8a54-35643d78ec58")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4154,6 +4301,39 @@
 			(uuid "5faae0f2-3464-4d05-ab0d-4eb68e8e0f9b")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -4247,12 +4427,6 @@
 		(path "/ff4bd832-5d67-437c-ae19-19df8ec19904")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4511,12 +4685,6 @@
 		(path "/3eb6dc58-8254-448b-acc4-7712bfa4c86e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4738,6 +4906,39 @@
 			(uuid "51b65ca6-1b13-407c-897d-1e1908c532b3")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -4793,12 +4994,6 @@
 		(path "/b8bc6f8f-4bf2-42c6-a685-3178405f91e1")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5020,6 +5215,39 @@
 			(uuid "74883f54-f71a-46c4-a9ea-ce38903f5a30")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -5075,12 +5303,6 @@
 		(path "/9eea4876-c823-47d9-b98b-b8c30d532729")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5302,6 +5524,39 @@
 			(uuid "0510a902-aaf2-450a-be0f-a0b295c59680")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -5395,12 +5650,6 @@
 		(path "/e11e9a5a-970d-4171-8fb3-b2c5a2e0cf12")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5659,12 +5908,6 @@
 		(path "/fadf4f0f-0cf8-4ee6-8c7e-6f00114a7f7e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5886,6 +6129,39 @@
 			(uuid "1200199a-ef1c-40ef-9367-c09635130986")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_6.25u"
 		(layer "F.Cu")
@@ -5940,12 +6216,6 @@
 		(path "/27b83695-5042-4c2c-8f9c-5d9378730845")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6376,12 +6646,6 @@
 		(path "/e2ac71fc-9649-4478-9848-4ba3ca79e7bf")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6678,12 +6942,6 @@
 		(path "/6867be45-c9f1-443a-87a7-a95f14628ca4")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6980,12 +7238,6 @@
 		(path "/97b5e863-eac1-462b-9892-df1b5c183b27")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7244,12 +7496,6 @@
 		(path "/80e9832e-fb8d-4424-90cf-e19aca34b896")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7471,6 +7717,39 @@
 			(uuid "872f36f9-85b3-43ac-a2ab-e82f27fd85a2")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -7564,12 +7843,6 @@
 		(path "/0563f7f0-257b-459f-a0fd-e7445a50147b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7866,12 +8139,6 @@
 		(path "/06db7927-2bcf-47e7-ab56-d0e8fdd57e8f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8168,12 +8435,6 @@
 		(path "/868b0bf5-ce88-419b-bb44-637a8d56aba8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8470,12 +8731,6 @@
 		(path "/70e3ea1c-4738-433f-b477-cca2701760c7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8734,12 +8989,6 @@
 		(path "/98466e1c-89f7-4084-921e-43a785bb277a")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8961,6 +9210,39 @@
 			(uuid "e36c2755-be32-4456-b577-0aec376f16c9")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -9054,12 +9336,6 @@
 		(path "/9538b164-13f1-48be-b63c-0f079498c7a0")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9318,12 +9594,6 @@
 		(path "/f4ccb85b-a6f7-4836-ab8c-6617924e3c60")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9545,6 +9815,39 @@
 			(uuid "5de7dd24-a13b-4b6e-9d97-0656fda64b3d")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -9600,12 +9903,6 @@
 		(path "/ffbd13dc-4de9-418a-9bac-5cc4de39b7d3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9827,6 +10124,39 @@
 			(uuid "60151f87-df00-4e18-98cc-a3f4da9b926c")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -9920,12 +10250,6 @@
 		(path "/bbdb7a32-1c08-4f9e-ae77-d1b867ccc46d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10222,12 +10546,6 @@
 		(path "/517b17e1-f030-41fa-843f-1b40488b2686")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10486,12 +10804,6 @@
 		(path "/94a051f0-ce59-4172-96b8-e0e4c60b657b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10713,6 +11025,39 @@
 			(uuid "66a37fa9-b801-4ab6-bba3-d52de1369584")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -10768,12 +11113,6 @@
 		(path "/31ff453a-f8d5-4aae-991d-c9a557ed9a36")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10995,6 +11334,39 @@
 			(uuid "c261b67f-6373-4d11-89f9-9d4f32c46c5f")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "images:hackclub_logo"
 		(layer "F.Cu")
@@ -11389,12 +11761,6 @@
 		(path "/6eab623a-a58b-4b89-9e75-bfd44c2ebab8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11653,12 +12019,6 @@
 		(path "/751fe049-f950-420f-af7d-4b8a46068e98")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11880,6 +12240,39 @@
 			(uuid "fad5382f-2468-4c19-950e-3b5ed65e8c3e")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -11973,12 +12366,6 @@
 		(path "/7842713d-4208-423f-b570-c490fee055bb")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12275,12 +12662,6 @@
 		(path "/855fd842-145e-4384-b983-0a08a2ed41aa")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12577,12 +12958,6 @@
 		(path "/4fa4320e-0637-4e2e-871c-ff2e3f5cc0d3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12879,12 +13254,6 @@
 		(path "/4a148c35-55a2-497b-b191-c71e98657f00")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13181,12 +13550,6 @@
 		(path "/d09a4446-a07b-43ac-84ff-ed3932154a26")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13445,12 +13808,6 @@
 		(path "/255fbe5e-e106-4b51-b308-30ec049db09a")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13672,6 +14029,39 @@
 			(uuid "cd243cdb-ce17-4ec2-8213-4cc7922102d9")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -13765,12 +14155,6 @@
 		(path "/05c4788d-2468-482d-807e-6c022027b8cc")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14029,12 +14413,6 @@
 		(path "/e48f0adf-211b-4214-964e-574688f15822")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14256,6 +14634,39 @@
 			(uuid "000523e2-4e8d-4009-b254-693372d48556")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -14311,12 +14722,6 @@
 		(path "/c77ea188-70a5-4b1b-9bd5-f2c684306e7f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14538,6 +14943,39 @@
 			(uuid "43285b7c-ab9d-4d57-b8b6-34fd12f66229")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -14593,12 +15031,6 @@
 		(path "/4fd30b57-b124-437b-b675-a694fb540e60")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14820,6 +15252,39 @@
 			(uuid "b040fba3-dbe4-4dc2-aa7b-7676100901bf")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -14913,12 +15378,6 @@
 		(path "/77deeee0-896c-4c1a-a184-48206c3528b9")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15215,12 +15674,6 @@
 		(path "/1d527087-307e-46ee-8faf-2ec260cceaeb")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15479,12 +15932,6 @@
 		(path "/146fa0bd-103f-4123-8aab-2a446c3e5ab3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15706,6 +16153,39 @@
 			(uuid "70f8ca6c-2ffa-4a7e-af56-d542728fd135")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -15799,12 +16279,6 @@
 		(path "/8874de26-3589-465d-97d5-6edbee287f83")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16101,12 +16575,6 @@
 		(path "/8d36130e-32c9-4f4b-8bd0-207c486fcd9f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16403,12 +16871,6 @@
 		(path "/6df10cb9-b945-4557-82cc-1cac8efa4e1e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16705,12 +17167,6 @@
 		(path "/f6f7f1a5-8537-44f1-8c5a-ac2405cec7a3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17007,12 +17463,6 @@
 		(path "/3bf7c163-a7df-49bf-9b1b-962cf1097999")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17309,12 +17759,6 @@
 		(path "/541487ce-96e3-4552-bfde-79d494b3b2ab")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17573,12 +18017,6 @@
 		(path "/5828eacf-a04c-465f-9af0-d802e4379bb7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17800,6 +18238,39 @@
 			(uuid "cb90a9cd-1303-4c64-8348-281e28d3b0d4")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -17893,12 +18364,6 @@
 		(path "/01e5fb00-9ff5-41c5-9d14-5244f95648d5")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18195,12 +18660,6 @@
 		(path "/13f6823d-3927-45d6-a89e-d6e8d338d64a")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18497,12 +18956,6 @@
 		(path "/0f9853a2-eda8-4d8e-b18f-362c0d686d66")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18799,12 +19252,6 @@
 		(path "/c93f87a1-ad33-41fb-83f7-05ff02a40890")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19101,12 +19548,6 @@
 		(path "/29fb7a3c-ce91-4bdd-8e59-80984cee285c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19365,12 +19806,6 @@
 		(path "/9f6ac9be-7105-4a05-bda5-83b1c36df6a7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19592,6 +20027,39 @@
 			(uuid "2bac788a-b823-4c0b-970d-25943ffef63f")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -19647,12 +20115,6 @@
 		(path "/6c700ea3-4d7e-4d97-aafd-ee28b9645331")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19874,6 +20336,39 @@
 			(uuid "cc8400e9-36e7-46cc-a556-3b7c298dbfb3")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -19929,12 +20424,6 @@
 		(path "/16be2ab6-251d-4938-b7e1-a97c32404dee")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20156,6 +20645,39 @@
 			(uuid "5a4f7663-33f3-427c-a147-29bacc30f6a8")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -20211,12 +20733,6 @@
 		(path "/6adf7e4b-b059-486f-9bcb-e6bc0d2c2a93")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20438,6 +20954,39 @@
 			(uuid "f44c75c0-342b-4eb2-b1b1-36f362bc1905")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -20531,12 +21080,6 @@
 		(path "/e7d00996-f290-40ff-ab44-87877bf13a0c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20833,12 +21376,6 @@
 		(path "/6b595c1b-3c29-4ed4-b5d6-3bdd04967441")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21135,12 +21672,6 @@
 		(path "/3312f331-09c7-4ca3-bcf8-9c85c5dae321")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21399,12 +21930,6 @@
 		(path "/c33c1e46-30b4-41be-bbda-c530357d9d8d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21626,6 +22151,39 @@
 			(uuid "533aa7eb-cad0-446c-83c9-263745211354")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -21681,12 +22239,6 @@
 		(path "/e46093de-8d11-450a-9e14-5216c3aeb7ff")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21908,6 +22460,39 @@
 			(uuid "ce99776c-7531-44f6-b7ea-a91e0f53fff8")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -22001,12 +22586,6 @@
 		(path "/f8b3e4be-e475-416b-b32f-6c0c26cda0d7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22303,12 +22882,6 @@
 		(path "/4e837e79-e278-4298-8e7c-419cdf7b482f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22605,12 +23178,6 @@
 		(path "/815bb140-685b-4a9f-942e-ea4fa4b541f3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22869,12 +23436,6 @@
 		(path "/d3cd6b83-39cd-472d-b22f-bbc1557099c4")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23096,6 +23657,39 @@
 			(uuid "81981dd0-b016-40b8-aa0a-749174d1470e")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -23151,12 +23745,6 @@
 		(path "/871851cb-2852-4db9-bdff-cb66c3a00285")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23378,6 +23966,39 @@
 			(uuid "fa6cd4e8-ceca-4c97-97e0-cfdb1806fb46")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -23471,12 +24092,6 @@
 		(path "/52f56b40-02f5-4284-91f5-09d199e6c3a6")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23735,12 +24350,6 @@
 		(path "/e5cbda06-ea49-42fd-b492-3cd69db6da50")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23962,6 +24571,39 @@
 			(uuid "3e21d032-9ab0-4e11-8f58-55a6ef66dc46")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -24017,12 +24659,6 @@
 		(path "/b03e116c-3971-4eec-9d79-9ac9096d103d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24244,6 +24880,39 @@
 			(uuid "0e802fd1-fe25-4f12-835b-859bc2db1d12")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -24299,12 +24968,6 @@
 		(path "/794bd1e0-0a6c-4080-a4b6-daed6a1f0f56")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24526,6 +25189,39 @@
 			(uuid "dfd3d706-a2b4-43e8-a65a-6a34039e623a")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -24581,12 +25277,6 @@
 		(path "/c648f210-af10-4686-9de7-2a179fcc4503")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24808,6 +25498,39 @@
 			(uuid "dfcabe05-9344-4576-85ce-2f2d51221ef0")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -24863,12 +25586,6 @@
 		(path "/c63ac4b7-99b0-4880-8353-36e64fa716eb")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25090,6 +25807,39 @@
 			(uuid "2d3a3075-99ff-4db1-a4d7-85d4f02d6946")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -25145,12 +25895,6 @@
 		(path "/1861c4ee-428d-4a6d-acfe-006d22c6f985")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25372,6 +26116,39 @@
 			(uuid "82a5eb85-52ac-4fa7-b9fe-613157e66906")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -25427,12 +26204,6 @@
 		(path "/1910f84c-956d-4a93-9c29-ee79593f6b76")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25654,6 +26425,39 @@
 			(uuid "508339fb-6f26-41d5-acdc-64cebfde187c")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -25709,12 +26513,6 @@
 		(path "/4a4a777a-ccb8-4fe8-bd2b-656b73c8028b")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25936,6 +26734,39 @@
 			(uuid "3a60f896-1a62-4aca-9ea2-4c53c2d5f52e")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -26029,12 +26860,6 @@
 		(path "/a1d5804d-db81-454e-819e-f50386e4fe05")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26293,12 +27118,6 @@
 		(path "/e840abbc-8f3a-4e2c-b8e1-09729fa739da")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26520,6 +27339,39 @@
 			(uuid "bcf7a04b-b26c-4aca-b082-b6fe3b078c32")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -26575,12 +27427,6 @@
 		(path "/6df96ed7-da1e-4108-ab50-ebe74e4745f1")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26802,6 +27648,39 @@
 			(uuid "b96f48a2-981e-4f12-aead-c9565c8f2275")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -26895,12 +27774,6 @@
 		(path "/1eea153b-b69c-4e59-a4e9-4f090816ec9e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27197,12 +28070,6 @@
 		(path "/9f13f6ef-d252-45f6-856f-b09fd03705af")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27461,12 +28328,6 @@
 		(path "/c638c434-3e29-4ebc-9f27-444b25ba7418")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27688,6 +28549,39 @@
 			(uuid "3e883b76-5ce6-482c-941b-a598d4837281")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -27781,12 +28675,6 @@
 		(path "/0af8ec4a-7444-4acb-9a13-c0195f9963cb")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28083,12 +28971,6 @@
 		(path "/35e84faa-8b50-42fc-8de4-db035084c3f0")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28347,12 +29229,6 @@
 		(path "/f1214812-7a6f-4136-945e-dd682efbf71e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28574,6 +29450,39 @@
 			(uuid "62d2c3b5-1b25-4577-b17c-ef511c34a379")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -28667,12 +29576,6 @@
 		(path "/4bc3f4a0-3168-45e2-8f8b-b575c59e4313")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28969,12 +29872,6 @@
 		(path "/742e99b4-9ef3-442b-b69b-d64ed7894ed9")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29233,12 +30130,6 @@
 		(path "/3cb18b1c-3afb-4e4e-97b8-53aee4b25395")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29460,6 +30351,39 @@
 			(uuid "cccc4a7d-95cb-4e84-a3a8-5e58438bdadc")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -29515,12 +30439,6 @@
 		(path "/ad92d476-cbb4-49a0-b08e-96bef6c66d04")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29742,6 +30660,39 @@
 			(uuid "c631e3dd-16d4-4e30-ac4e-de6459ce96c1")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -29835,12 +30786,6 @@
 		(path "/b6101aca-e984-40a6-ab3d-9c04f8da855f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30137,12 +31082,6 @@
 		(path "/b3e37b2d-596e-4759-8e4f-c5ed110623e8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30401,12 +31340,6 @@
 		(path "/0fa03dab-5c86-4a65-b4e7-316ff6d03dde")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30628,6 +31561,39 @@
 			(uuid "ab93df74-d2f3-4f53-b16d-55d72f0c85fc")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_2.25u"
 		(layer "F.Cu")
@@ -30682,12 +31648,6 @@
 		(path "/d21293c6-52ad-4d21-a30e-4203dec8db70")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31080,12 +32040,6 @@
 		(path "/186cd544-a2a5-4a4d-b5d2-d5b537c6e75c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31307,6 +32261,39 @@
 			(uuid "56657014-454c-4519-ae11-eb0179ccf6c8")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -31400,12 +32387,6 @@
 		(path "/5bcea8fc-50fa-4c04-aaf6-7676b725b74c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31702,12 +32683,6 @@
 		(path "/e23d7238-9d25-45cc-bece-b05a8c2dd3ba")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32004,12 +32979,6 @@
 		(path "/22c5485c-aca6-4d79-b9b3-f6c457b48f7c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32268,12 +33237,6 @@
 		(path "/25ac7964-87f1-4bd0-878c-9e0476274d54")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32495,6 +33458,39 @@
 			(uuid "539ec348-0547-49f0-9556-4cf9f0e89c17")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -32550,12 +33546,6 @@
 		(path "/ea5b4703-d708-4e88-8cca-cdc14e7828e1")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32777,6 +33767,39 @@
 			(uuid "551e244a-bb05-4a5c-b44e-6e6d09a2f6be")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -32832,12 +33855,6 @@
 		(path "/7fc6151c-e6c6-4ad6-a79d-cb8920b30bf5")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33059,6 +34076,39 @@
 			(uuid "ccc84487-ad0a-4aca-9a3e-f0da3bd41476")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -33114,12 +34164,6 @@
 		(path "/d63363a6-4df8-48e4-b9c1-7d5ff7241824")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33341,6 +34385,39 @@
 			(uuid "f6ce7fd1-a3d0-4dc9-915b-ede2b031c35b")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -33434,12 +34511,6 @@
 		(path "/d03cd36e-bbc5-4411-97ea-b7ced9cceaa0")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33698,12 +34769,6 @@
 		(path "/b390ab2b-ac0e-4c64-9c6e-504ba9fe138d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33925,6 +34990,39 @@
 			(uuid "f0b73184-a7c2-42c1-b897-7d456b3bfe16")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -33980,12 +35078,6 @@
 		(path "/f9d9e558-0c90-4672-bb04-7172e2d2cfd2")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34207,6 +35299,39 @@
 			(uuid "4732b88a-af90-47e9-a26c-b82ca5fab17d")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -34262,12 +35387,6 @@
 		(path "/a04da4cc-a7e7-4f2c-86d8-478e443e8730")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34489,6 +35608,39 @@
 			(uuid "f52b5784-c9b5-4cfd-a28d-428f656ba38e")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -34544,12 +35696,6 @@
 		(path "/f8013dc1-cb20-4147-8b33-c33741dd992e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34771,6 +35917,39 @@
 			(uuid "2dbe1e17-62c0-4195-aaed-0da74f01daf1")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -34864,12 +36043,6 @@
 		(path "/d778a223-d9e0-4f3d-8bfc-29ee6b5a4ee6")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35128,12 +36301,6 @@
 		(path "/6be7dd8f-0f60-4a7b-a15a-88668a907f9e")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35355,6 +36522,39 @@
 			(uuid "9c0608c9-12cb-447a-80e6-41fe8c4cc0ba")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -35410,12 +36610,6 @@
 		(path "/bcad47c6-84ab-4b79-85e3-6674a618df72")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35637,6 +36831,39 @@
 			(uuid "c0b86216-1bb0-4d07-a34e-ad921fca4a4f")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -35692,12 +36919,6 @@
 		(path "/01cd11ad-246a-478f-bf64-6ff3f4574726")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35919,6 +37140,39 @@
 			(uuid "280841c2-e9f9-4a7d-a683-24dcba974f0b")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -35974,12 +37228,6 @@
 		(path "/7ec21efe-a5f9-494d-a17a-55cc8819d17d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36201,6 +37449,39 @@
 			(uuid "3772c73c-8e0f-4270-98a4-db777643d062")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -36256,12 +37537,6 @@
 		(path "/1ec3707e-b6a3-458c-a274-56936126066c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36483,6 +37758,39 @@
 			(uuid "09048f09-9cda-4115-b27b-0be1528685d0")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -36576,12 +37884,6 @@
 		(path "/6f4fe09a-4d45-4394-b356-ba5f69cd64c6")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36878,12 +38180,6 @@
 		(path "/e989f441-6f3f-4904-b1d7-51f8afc61493")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37142,12 +38438,6 @@
 		(path "/4a8889c2-5bed-4295-aba1-e3bab0066aa7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37369,6 +38659,39 @@
 			(uuid "f10a9a7c-4a68-4c64-bf86-e06840e21446")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -37424,12 +38747,6 @@
 		(path "/31c6baed-c700-4881-b5eb-c675db4c7148")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37651,6 +38968,39 @@
 			(uuid "d0852d68-9346-4423-86af-575ab5486736")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -37706,12 +39056,6 @@
 		(path "/696b845b-98c4-402c-ac59-aa0616fe2042")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37933,6 +39277,39 @@
 			(uuid "3c9cbd76-efe3-40e0-940d-c2f68e3f54f9")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -37944,7 +39321,7 @@
 			(at 0 3.175 0)
 			(layer "Dwgs.User")
 			(hide yes)
-			(uuid "20865855-1cde-4d45-934e-26ab95037d38")
+			(uuid "4e01319d-14b1-4e91-a680-48bad48d2f91")
 			(effects
 				(font
 					(size 1 1)
@@ -37955,7 +39332,7 @@
 		(property "Value" "SW_Push"
 			(at 0 -3 0)
 			(layer "F.Fab")
-			(uuid "35edb03d-c52c-46b6-a2d7-e64d34539381")
+			(uuid "c5de8e13-7a33-4a3b-b0de-67acb5ad0c77")
 			(effects
 				(font
 					(size 1 1)
@@ -37967,7 +39344,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "702f59c9-7170-4a9d-a776-da3310374007")
+			(uuid "4d487fcc-3a90-4724-a4fb-06e4dc076ab6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37978,7 +39355,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e9abbc0d-afa8-4284-9caf-edf7d0a2ee78")
+			(uuid "5b6584ec-f07e-4745-a005-49e0e4c9a064")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37988,12 +39365,6 @@
 		(path "/e8cd67b4-1209-4972-813e-9bb4e9698a61")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38215,6 +39586,52 @@
 			(uuid "edf26f20-3aef-4801-9f55-cb48065a241a")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(hide yes)
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(hide yes)
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/ImageToStl.com_Cherry+MX+keycaps+v4.step"
+			(offset
+				(xyz 11 99.5 -13)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -38270,12 +39687,6 @@
 		(path "/78300df7-97a5-407c-8d3f-4087dfacc711")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38497,6 +39908,39 @@
 			(uuid "deaad505-8809-446a-87ec-0a9f029bed3c")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -38590,12 +40034,6 @@
 		(path "/c0107763-fa22-4217-bc00-d9f7fd93fafd")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38892,12 +40330,6 @@
 		(path "/8456553f-8d98-4832-b811-43fe9d835a44")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39194,12 +40626,6 @@
 		(path "/58123bfc-2a03-47fb-bbbf-7e6d566b50fd")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39496,12 +40922,6 @@
 		(path "/c1b6b224-be6a-45fa-893e-951ac9c71529")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39798,12 +41218,6 @@
 		(path "/68e8e13a-4aa6-46de-a167-2746fe79afb3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40062,12 +41476,6 @@
 		(path "/fff86bbc-7446-4b75-b5ca-136c57fb0c27")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40289,6 +41697,39 @@
 			(uuid "33950738-f2c3-4e3c-bdb0-4ef6f797771f")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -40344,12 +41785,6 @@
 		(path "/9261d9a7-557b-4d26-b77c-b499c115257f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40571,6 +42006,39 @@
 			(uuid "66cad047-47cd-4751-9861-812bb8ff6598")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -40626,12 +42094,6 @@
 		(path "/87a70c4e-4e4b-4b89-81bc-46efcc2b3f00")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40853,6 +42315,39 @@
 			(uuid "2c9928a5-c9db-40d2-9702-41b3b46081c2")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -40946,12 +42441,6 @@
 		(path "/9bbd75ff-6f2c-4a63-8865-6f48c0e0f5c8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41248,12 +42737,6 @@
 		(path "/5cf72ddc-a4b0-4bcd-8c09-8644916f8183")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41851,12 +43334,6 @@
 		(path "/8234eb44-4fd5-4f36-a742-9aaaffa72ee2")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42153,12 +43630,6 @@
 		(path "/ee332630-a864-4058-9064-101ab9b02ee8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42455,12 +43926,6 @@
 		(path "/883c0f60-ee51-4259-9745-292f4d1f1db9")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42757,12 +44222,6 @@
 		(path "/900d7910-7038-4f37-90d3-10c2eb123013")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43059,12 +44518,6 @@
 		(path "/f40b08d2-656f-47b1-b687-b6cb255f7ae3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43323,12 +44776,6 @@
 		(path "/6773ed38-9cc6-4493-a0ef-0a3cc20f20df")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43550,6 +44997,39 @@
 			(uuid "2b986e0c-908f-423d-87c0-ab84563239c9")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -43605,12 +45085,6 @@
 		(path "/397f8583-2ae7-4f5e-b5c0-d5caf391fc22")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43832,6 +45306,39 @@
 			(uuid "b636de68-2ca3-49f8-aa84-62b388ab9794")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -43887,12 +45394,6 @@
 		(path "/4e59e4b5-678e-4ac5-a44f-117a9f7c8bd4")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44114,6 +45615,39 @@
 			(uuid "2118d8a2-e31e-466e-b1b0-c8d1995a40ae")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -44169,12 +45703,6 @@
 		(path "/8f721f19-41cf-4b16-91b8-dacb5297aa19")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44396,6 +45924,39 @@
 			(uuid "76dfa430-3d3d-4112-ba58-583a91bd88ad")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -44451,12 +46012,6 @@
 		(path "/9fa70f95-dc56-47d5-8196-936163014d30")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44678,6 +46233,39 @@
 			(uuid "2387a042-93a6-41ad-8900-695f19258704")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -44771,12 +46359,6 @@
 		(path "/affd8045-6c36-400b-a741-71084ca48034")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45035,12 +46617,6 @@
 		(path "/24979df0-c6e0-4c75-adc9-11886a257657")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45262,6 +46838,39 @@
 			(uuid "dbbdab87-2f01-4654-addd-ec43190192a0")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -45317,12 +46926,6 @@
 		(path "/477bd80d-6983-4dab-89c9-cdf0fe4630a7")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45544,6 +47147,39 @@
 			(uuid "efb88929-1aa5-4a4d-bc2d-0696b98b45aa")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:STAB_MX_P_2u"
 		(layer "F.Cu")
@@ -45598,12 +47234,6 @@
 		(path "/158b6a7c-95f3-41ca-b9c4-c5d0568ee26a")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45996,12 +47626,6 @@
 		(path "/a0debd19-b7ce-4d63-ae80-926d45dc9485")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46223,6 +47847,39 @@
 			(uuid "eaf53dfd-e2f9-4a84-b42d-d5275f22a908")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -46316,12 +47973,6 @@
 		(path "/b7e4adea-69b3-4c59-a615-618fa889f978")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46580,12 +48231,6 @@
 		(path "/faa2b3c1-2640-400e-8e4d-99b769c0e7c3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46807,6 +48452,39 @@
 			(uuid "7f5886d7-cadf-4354-9b47-28102ef43e40")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -46900,12 +48578,6 @@
 		(path "/9b884f06-268a-42fd-b9e5-fe9d3ef2c444")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47164,12 +48836,6 @@
 		(path "/944cee6e-9a5e-4579-b216-71ee13e15461")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47391,6 +49057,39 @@
 			(uuid "6579f508-6bcb-45ca-b11f-8dd95d68b1b7")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -47446,12 +49145,6 @@
 		(path "/bff85a3d-8edf-4eb0-b775-b3ed8806256f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47673,6 +49366,39 @@
 			(uuid "3f584a66-4a4e-41ea-8df5-7d16ae0060e9")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -47766,12 +49492,6 @@
 		(path "/ee55223a-66cb-410d-a926-16e13768271c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48030,12 +49750,6 @@
 		(path "/2034c285-f327-4b56-9c5a-c189ff023476")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48257,6 +49971,39 @@
 			(uuid "ecf36f9a-8550-42ab-92a4-917a902cde09")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "PCM_marbastlib-mx:SW_MX_1u"
 		(layer "F.Cu")
@@ -48312,12 +50059,6 @@
 		(path "/eb35d789-4a92-4b33-bcf9-9a700dc49e5d")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48539,6 +50280,39 @@
 			(uuid "48af5f04-8422-4300-bcc7-1110487b1e3d")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -48632,12 +50406,6 @@
 		(path "/964dad24-b3f5-42e8-a421-14f2c2342d3c")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48895,12 +50663,6 @@
 		(path "/a05665ed-0ee9-415a-8a7d-ed3ebdfc54e8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49331,12 +51093,6 @@
 		(path "/3ddae3fc-18b8-4620-9230-a1e7f319f0cf")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49633,12 +51389,6 @@
 		(path "/ca5fae16-2c1e-4d5a-a3f3-bd6cf7c714ee")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49899,12 +51649,6 @@
 		(path "/326a0004-ea46-476c-ac65-2070eb1e28a8")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A" "C" "B" "S1" "S2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50290,12 +52034,6 @@
 		(path "/abef12f7-b432-4e98-898c-d1624be8c818")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50559,15 +52297,6 @@
 		(path "/f8a42e88-7a7c-47fe-823b-92d3d572cbf3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "30" "37" "1" "2" "4" "5" "6" "7" "9" "10" "11" "12" "14" "15"
-					"16" "17" "19" "20" "39" "40" "3" "23" "28" "18" "13" "38" "8" "36"
-					"21" "22" "24" "25" "26" "27" "29" "35" "31" "32" "34" "33"
-				)
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51970,7 +53699,7 @@
 			)
 		)
 		(group ""
-			(uuid "95ac6be2-6676-458e-82eb-a5b09fa8a7e3")
+			(uuid "8ff13489-676c-4481-ba45-abd03d620274")
 			(members "13451b9e-1117-4505-8635-8c12dbc0d2da" "2546ec86-1f58-48b9-abf3-66a52764425a"
 				"33c95ca3-1381-46a6-807c-d5a9f03c7506" "5543cf0d-eb23-47cf-ba8d-8f8d7940bb8a"
 				"71222804-8f20-47e3-bd1e-6a41ed3a1879" "a1bef6b2-33a0-489d-b183-a7a8b592a6ab"
@@ -51988,7 +53717,7 @@
 			)
 		)
 		(group ""
-			(uuid "8ff13489-676c-4481-ba45-abd03d620274")
+			(uuid "95ac6be2-6676-458e-82eb-a5b09fa8a7e3")
 			(members "03188370-4648-411c-bd65-1ca14ab0b7b1" "116cd2ba-a935-42a9-9ec7-d4ab0ef81842"
 				"139a9542-cac7-48f3-879c-f452785495b9" "1567efb0-9169-4625-b8a6-4b651a077602"
 				"1aeeac9a-8eb6-452e-b05d-75050d9445c4" "38b0301f-4171-4ad9-a6ec-8a6371e048b1"
@@ -52154,12 +53883,6 @@
 		(path "/6b05cb2d-9752-4d07-ae87-b6c73087ea80")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52456,12 +54179,6 @@
 		(path "/b9e3ea7b-8737-49de-9335-06118483639f")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52720,12 +54437,6 @@
 		(path "/bd866905-fa8c-403f-9a41-a6cc03c625e3")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52947,6 +54658,39 @@
 			(uuid "3baae5b4-702a-4d72-abf5-55c97473f216")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/jackj/Downloads/cherry_MX.STEP"
+			(offset
+				(xyz -7.4 7.35 -7.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u.stp"
+			(offset
+				(xyz 0 0 -13)
+			)
+			(scale
+				(xyz 0.001 0.001 0.001)
+			)
+			(rotate
+				(xyz -180 -0 -0)
+			)
+		)
+		(model "C:/Users/jackj/Downloads/1u(1).stl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
@@ -53040,12 +54784,6 @@
 		(path "/c7f1595d-251b-4871-9472-30355cec8d49")
 		(sheetname "/")
 		(sheetfile "custom-keyboard.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
